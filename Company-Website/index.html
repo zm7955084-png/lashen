@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lashen Construction</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(to right, #1e3a5f, #2b5876);
+    color: white;
+    padding: 40px 20px;
+}
+
+/* Sections */
+.section {
+    padding: 30px;
+}
+
+.box {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: scale(1.03);
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.project {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.project img {
+    display: block;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project .overlay {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.4); /* طبقة بنية شفافة */
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project:hover .overlay {
+    background: rgba(0,0,0,0); /* تختفي عند Hover */
+}
+
+.project:hover img {
+    transform: scale(1.05); /* تكبر شوية عند Hover */
+}
+
+/* Call-to-Action */
+.call-to-action a {
+    padding:10px 20px;
+    background:#1e3a5f;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* Footer */
+.footer .dropdown {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    color: #1e3a5f;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.footer .dropdown-content {
+    display: none;
+    position: absolute;
+    background: white;
+    min-width: 150px;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.footer .dropdown-content a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+.footer .dropdown-content a:hover {
+    background: #f1f1f1;
+}
+
+.footer .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Image Modal */
+#imageModal {
+    display: none;
+    position: fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#imageModal img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <h1>🏗️ Lashen Construction</h1>
+    <p>Lashen… Building Trust, Delivering Excellence</p>
+</div>
+
+<!-- About -->
+<div class="section box">
+    <h2>About Us</h2>
+    <p><b>Where Quality Meets Commitment</b></p>
+    <p>نقدم حلول متكاملة في مجال المقاولات العامة، بدايةً من التخطيط وحتى التسليم النهائي، وفق أعلى معايير الجودة والدقة</p>
+    
+</div>
+
+<!-- Services -->
+<div class="section box">
+    <h2>Our Services</h2>
+    <p>✔ تنفيذ احترافي</p>
+    <p>✔ التزام بالمواعيد</p>
+    <p>✔ إشراف هندسي متخصص</p>
+</div>
+
+<!-- Projects -->
+<div class="section box">
+    <h2>Our Projects</h2>
+    <div class="project-container">
+        <div class="project" onclick="openImage('1.jpg.jpeg')">
+            <img src="1.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+        <div class="project" onclick="openImage('2.jpg.jpeg')">
+            <img src="2.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+        <div class="project" onclick="openImage('3.jpg.jpeg')">
+            <img src="3.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('5.jpg.jpeg')">
+            <img src="5.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('6.jpg.jpeg')">
+            <img src="6.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('7.jpg.jpeg')">
+            <img src="7.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('8.jpg.jpeg')">
+            <img src="8.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('9.jpg.jpeg')">
+            <img src="9.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('10.jpg.jpeg')">
+            <img src="10.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('11.jpg.jpeg')">
+            <img src="11.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('12.jpg.jpeg')">
+            <img src="12.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+         <div class="project" onclick="openImage('13.jpg.jpeg')">
+            <img src="13.jpg.jpeg">
+            <div class="overlay"></div>
+        </div>
+    </div>
+</div>
+
+<!-- Call-to-Action -->
+
+
+<!-- Footer -->
+<!-- Footer -->
+<div class="section box footer">
+    <h2>Eng. Mamdouh Lashen</h2>
+    <div class="dropdown">
+        📞 01094699708
+        <div class="dropdown-content">
+            <a href="tel:01094699708">📞 Call</a>
+            <a href="sms:01094699708">✉ Message</a>
+            <a href="https://wa.me/201094699708" target="_blank">💬 WhatsApp</a>
+        </div>
+    </div>
+
+    -
+
+    <div class="dropdown">
+        📞 01018427308
+        <div class="dropdown-content">
+            <a href="tel:01018427308">📞 Call</a>
+            <a href="sms:01018427308">✉ Message</a>
+            <a href="https://wa.me/201018427308" target="_blank">💬 WhatsApp</a>
+        </div>
+    </div>
+</div>
+
+<!-- Image Modal -->
+<div id="imageModal" onclick="closeImage()">
+    <img id="modalImg">
+</div>
+
+<script>
+function openImage(src) {
+    document.getElementById("imageModal").style.display = "flex";
+    document.getElementById("modalImg").src = src;
+}
+
+function closeImage() {
+    document.getElementById("imageModal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
